@@ -72,7 +72,6 @@ export default function MemberLogin() {
   return (
     <div className="future-wrap">
       <div className="future-bg" aria-hidden="true">
-        <div className="grid" />
         {!prefersReducedMotion && (
           <>
             <motion.div

@@ -52,7 +52,7 @@ export default function FantasyVerify() {
 
   return (
     <div className="future-wrap">
-      <div className="future-bg" aria-hidden="true"><div className="grid" /></div>
+      <div className="future-bg" aria-hidden="true" />
       <div className="future-card fx-login-card">
         <p className="fx-eyebrow">Canterbury CC · Fantasy League</p>
         <h1 className="future-title">Confirm your email</h1>

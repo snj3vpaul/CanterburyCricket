@@ -49,7 +49,7 @@ export default function FantasyDecide() {
 
   return (
     <div className="future-wrap">
-      <div className="future-bg" aria-hidden="true"><div className="grid" /></div>
+      <div className="future-bg" aria-hidden="true" />
       <div className="future-card fx-login-card">
         <p className="fx-eyebrow">Fantasy League · Admin</p>
         <h1 className="future-title">{approving ? "Approve player" : info ? "Reject registration" : "Registration"}</h1>
