@@ -1,5 +1,19 @@
 {
   "skills": {
+    "drill-me": {
+      "commit": "b468d1242bc16b201402aa0f07ca2e9047407643",
+      "computedHash": "03eaeaf2bb0ac5c763cc41c9d155f59aaf7e3f0692b967060d16bf14582785b1",
+      "skillPath": "skills/me/SKILL.md",
+      "source": "timini/drill-me",
+      "sourceType": "github"
+    },
+    "drill-status": {
+      "commit": "b468d1242bc16b201402aa0f07ca2e9047407643",
+      "computedHash": "d962b19375659d42a79903b0cd0180a4eae1bb9d738666529e7c295da1880088",
+      "skillPath": "skills/status/SKILL.md",
+      "source": "timini/drill-me",
+      "sourceType": "github"
+    },
     "humanize-ui": {
       "commit": "29f3eb9dc093068782948ac9f07ac6fbeba4f8a9",
       "computedHash": "1e3402e1b0a9ecfabc60c3f75bd78ccc7517efcc4270aa3e31bf76a5a58d32ec",
