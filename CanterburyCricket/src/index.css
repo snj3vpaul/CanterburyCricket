@@ -1,17 +1,17 @@
 /* index.css – GLOBAL ONLY */
 
 /* Club typefaces, self-hosted (public/fonts, SIL OFL). Latin only, preloaded in index.html.
-   Outfit = headings, numbers, buttons. Inter = body text. Both are variable (100–900). */
+   Saira = headings, numbers, buttons (sporty, scoreboard feel). Archivo = body text. Both variable. */
 @font-face {
-  font-family: "Outfit";
-  src: url("/fonts/outfit-var-latin-v5.woff2") format("woff2");
+  font-family: "Saira";
+  src: url("/fonts/saira-var-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Inter";
-  src: url("/fonts/inter-var-latin-v5.woff2") format("woff2");
+  font-family: "Archivo";
+  src: url("/fonts/archivo-var-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -38,8 +38,8 @@ body {
 @media print { body { background-color: #fff; } }
 
 :root {
-  --font-display: "Outfit", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Saira", "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 html, body {
   font-family: var(--font-body);
