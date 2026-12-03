@@ -1,5 +1,12 @@
 {
   "skills": {
+    "humanize-ui": {
+      "commit": "29f3eb9dc093068782948ac9f07ac6fbeba4f8a9",
+      "computedHash": "1e3402e1b0a9ecfabc60c3f75bd78ccc7517efcc4270aa3e31bf76a5a58d32ec",
+      "skillPath": "skills/humanize-ui/SKILL.md",
+      "source": "umitkaanusta/humanize-ui",
+      "sourceType": "github"
+    },
     "impeccable": {
       "commit": "1b869a1e565a7e7961b5b1f7698a85e11700f84e",
       "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
